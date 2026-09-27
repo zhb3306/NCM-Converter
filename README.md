@@ -94,7 +94,8 @@
 ### 作者
 **ZHB3306**  
 - GitHub: [zhb3306](https://github.com/zhb3306)  
-- 项目主页: [NCM-Converter](https://github.com/zhb3306/NCM-Converter)
+- Codeberg: [zhb1323306](https://codeberg.org/zhb1323306)  
+- 项目主页: [GitHub](https://github.com/zhb3306/NCM-Converter) | [Codeberg 镜像](https://codeberg.org/zhb1323306/NCM-Converter)
 
 ### 反馈与贡献
-如果你遇到任何问题或有改进建议，欢迎提交 [Issue](https://github.com/zhb3306/NCM-Converter/issues) 或 Pull Request。
+如果你遇到任何问题或有改进建议，欢迎提交 [GitHub Issue](https://github.com/zhb3306/NCM-Converter/issues)、[Codeberg Issue](https://codeberg.org/zhb1323306/NCM-Converter/issues) 或 Pull Request。
